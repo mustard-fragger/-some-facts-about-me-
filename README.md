@@ -64,3 +64,5 @@ discord user: 1_must4rd
 I can gift you ponies in your choice if you trade with me too teehee :>
 
 if you see me upset and you don't know how to encourage me, it's okay, I'm not pushing you to helping me. it's normal for me to be sad all the time!
+
+!!! My strawpage is currently on progress due to a bug where I can't see the gimmicks huhu !!!
