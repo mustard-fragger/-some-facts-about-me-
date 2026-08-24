@@ -65,4 +65,4 @@ I can gift you ponies in your choice if you trade with me too teehee :>
 
 if you see me upset and you don't know how to encourage me, it's okay, I'm not pushing you to helping me. it's normal for me to be sad all the time!
 
-!!! My strawpage is currently on progress due to a bug where I can't see the gimmicks huhu !!!
+I get easily out of place , sorry . 12/31/2026 . the day I will quit . sorry . I promise I might change my mind ! someday . sometime . somehow . sorry , huhu .
